@@ -23,6 +23,7 @@ Linktree처럼 내 모든 링크를 한 페이지에 모아두고 하나의 URL�
 - 컴포넌트는 `src/components/` 아래에 작성
 - 모바일 우선 반응형 (기준 폭 390px → 넓은 화면으로 확장)
 - 다크모드는 Tailwind `dark:` 방식으로 (`<html data-theme="dark">` 기준, 값은 localStorage "theme")
+- 디자인: 네오 브루탈리즘 (굵은 테두리 + 딱 떨어지는 그림자). 색은 globals.css 의 3개 변수(--paper 바탕 · --ink 먹 · --accent 연두)만 쓴다. 글꼴: 이름·버튼 나눔스퀘어라운드(font-display), 본문 Pretendard
 
 ## 보안 규칙 (절대)
 - DB 주소·비밀번호 같은 비밀값은 `.env.local` 에만 둔다. 코드에 직접 쓰지 않는다.

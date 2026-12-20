@@ -13,15 +13,17 @@ export default function Profile({ name, bio, image }: Props) {
       <Image
         src={image}
         alt={`${name} 프로필 사진`}
-        width={112}
-        height={112}
+        width={128}
+        height={128}
         priority
-        className="size-28 rounded-full object-cover ring-4 ring-white shadow-lg shadow-emerald-900/10 dark:ring-stone-800"
+        className="size-32 rounded-full border-[3px] border-ink bg-accent object-cover shadow-brutal-lg"
       />
-      <h1 className="mt-5 text-2xl font-bold tracking-tight text-stone-900 dark:text-stone-50">
+      <h1 className="mt-8 font-display text-[32px] font-extrabold leading-none tracking-tight">
         {name}
       </h1>
-      <p className="mt-1.5 text-[15px] break-keep text-balance text-stone-500 dark:text-stone-400">{bio}</p>
+      <p className="mt-4 max-w-[30ch] break-keep text-balance text-[15px] font-medium leading-relaxed text-ink/70">
+        {bio}
+      </p>
     </header>
   );
 }
